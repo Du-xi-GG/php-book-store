@@ -1,0 +1,112 @@
+body {
+    background-color: #444;
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    color: white;
+}
+
+header.admin-header {
+    background-color: #000;
+    color: white;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 20px;
+}
+
+.admin-header .header-left .admin-label {
+    font-weight: bold;
+    font-size: 18px;
+}
+
+.admin-header .header-center .logo-main {
+    font-size: 22px;
+    font-weight: bold;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.header-right a {
+    color: white;
+    text-decoration: none;
+    margin-left: 15px;
+    font-weight: bold;
+}
+.admin-label {
+    font-size: 14px;
+    font-style: italic;
+    color: #ccc;
+}
+
+.admin-main {
+    padding: 20px;
+}
+
+.admin-table {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: #1c1c1c;
+    box-shadow: 0 0 5px rgba(0,0,0,0.1);
+}
+
+.admin-table th, .admin-table td {
+    padding: 10px;
+    text-align: left;
+    border-bottom: 1px solid #555;
+}
+
+.admin-table th {
+    background-color: #000;
+    color: white;
+}
+
+.admin-table td {
+    color: #fff;
+}
+
+/* Novi redovi – bojenje naizmenično + hover */
+.admin-table tr:nth-child(even) {
+    background-color: #2b2b2b;
+}
+.admin-table tr:nth-child(odd) {
+    background-color: #1f1f1f;
+}
+.admin-table tr:hover {
+    background-color: #3d3d3d;
+}
+
+.aktiviraj-btn, .deaktiviraj-btn {
+    display: inline-block;
+    padding: 6px 10px;
+    border-radius: 5px;
+    text-decoration: none;
+    font-weight: bold;
+    color: white;
+}
+
+.aktiviraj-btn {
+    background-color: #191970; /*midnight blue*/
+}
+
+.deaktiviraj-btn {
+    background-color: #660000; /*https://cssgradient.io/shades-of-red/   blood red*/
+}
+
+.search-box {
+    margin: 20px auto;
+    width: 60%;
+    text-align: center;
+}
+
+.search-box input {
+    width: 100%;
+    padding: 10px;
+    font-size: 16px;
+    border: 2px solid #000;
+    border-radius: 5px;
+    background-color: #222;
+    color: white;
+}
+

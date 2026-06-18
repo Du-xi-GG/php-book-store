@@ -1,0 +1,206 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    background: #444;
+    color: #fff;
+}
+
+header.admin-header {
+    background-color: #000;
+    color: white;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 20px;
+}
+
+.admin-header .header-left .admin-label {
+    font-weight: bold;
+    font-size: 18px;
+}
+
+.admin-header .header-center .logo-main {
+    font-size: 22px;
+    font-weight: bold;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.header-right a {
+    color: white;
+    text-decoration: none;
+    margin-left: 15px;
+    font-weight: bold;
+}
+
+main.admin-main {
+    padding: 20px;
+}
+
+.add-button {
+    background-color: darkorange;
+    color: white;
+    padding: 10px 15px;
+    border-radius: 5px;
+    text-decoration: none;
+    font-weight: bold;
+    display: inline-block;
+    margin-bottom: 20px;
+}
+
+.search-box {
+    margin: 20px auto;
+    width: 60%;
+    text-align: center;
+}
+
+.search-box input {
+    width: 100%;
+    padding: 10px;
+    font-size: 16px;
+    border: 2px solid #000;
+    border-radius: 5px;
+    background-color: #222;
+    color: white;
+}
+
+.book-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+}
+
+.book-card {
+    perspective: 1000px;
+    width: 200px;
+    height: 320px;
+    cursor: pointer;
+}
+
+.book-inner {
+    position: relative;
+    width: 100%;
+    height: 100%;
+    transition: transform 0.6s;
+    transform-style: preserve-3d;
+}
+
+.book-card.flipped .book-inner {
+    transform: rotateY(180deg);
+}
+
+.book-front, .book-back {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    backface-visibility: hidden;
+    border: 1px solid #ccc;
+    border-radius: 10px;
+    overflow: hidden;
+    padding: 10px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.book-front {
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    color: white;
+}
+
+.book-info-box {
+    background-color: rgba(0, 0, 0, 0.6);
+    padding: 6px;
+    border-radius: 5px;
+    text-align: center;
+    margin-bottom: 5px;
+}
+
+.book-info-box .title {
+    font-size: 15px;
+    font-weight: bold;
+}
+
+.book-info-box .info {
+    font-size: 13px;
+    font-style: italic;
+}
+
+.price {
+    background-color: rgba(0, 0, 0, 0.6);
+    padding: 4px;
+    border-radius: 5px;
+    text-align: center;
+    font-size: 13px;
+    margin-bottom: 5px;
+}
+
+.book-buttons {
+    display: flex;
+    justify-content: space-between;
+}
+
+.bottom-section {
+    margin-top: auto;
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+
+.book-buttons a {
+    background-color: #dc3545;
+    color: white;
+    padding: 6px 10px;
+    border-radius: 5px;
+    text-decoration: none;
+    font-size: 13px;
+    font-weight: bold;
+}
+
+.book-buttons a:first-child {
+    background-color: #007bff;
+}
+
+.book-back {
+    background: white;
+    color: black;
+    transform: rotateY(180deg);
+    padding: 15px;
+    text-align: center;
+    font-size: 14px;
+    border-radius: 10px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.book-back h4 {
+    font-size: 16px;
+    margin-bottom: 10px;
+    color: #333;
+}
+
+.description {
+    flex-grow: 1;
+    color: #444;
+    margin-bottom: 10px;
+    overflow-y: auto;
+}
+
+.genre {
+    font-weight: bold;
+    color: #333;
+    font-size: 14px;
+    padding-top: 5px;
+    border-top: 1px solid #ccc;
+}
+

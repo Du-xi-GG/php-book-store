@@ -1,0 +1,137 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    background: #444;
+    color: #fff;
+}
+
+header.admin-header {
+    background-color: #000;
+    color: white;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 20px;
+}
+
+.header-left .admin-label {
+    font-weight: bold;
+    font-size: 18px;
+}
+
+.header-center .logo-main {
+    font-size: 22px;
+    font-weight: bold;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.header-right a {
+    color: white;
+    text-decoration: none;
+    margin-left: 15px;
+    font-weight: bold;
+}
+
+main.admin-main {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 30px;
+    min-height: 100vh;
+}
+
+.form-card {
+    background-color: #333;
+    border-radius: 10px;
+    padding: 25px 20px;
+    width: auto;
+    max-width: 320px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.6);
+}
+
+.book-inner {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 4px;
+}
+
+.form-group label {
+    font-size: 13px;
+    font-weight: bold;
+    color: #ddd;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+.form-group input, .form-group select, .form-group textarea {
+    width: 250px;
+    padding: 6px 8px;
+    border-radius: 5px;
+    border: none;
+    font-size: 13px;
+    background-color: #555;
+    color: white;
+}
+
+.form-group textarea {
+    height: 60px;
+    resize: vertical;
+}
+
+.bottom-section {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    margin-top: 10px;
+}
+
+.form-row {
+    display: flex;
+    justify-content: space-between;
+    gap: 10px;
+}
+
+.form-row div {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+
+.form-row input {
+    width: 115px;
+}
+
+.submit-btn {
+    background-color: darkorange;
+    color: white;
+    padding: 10px;
+    border: none;
+    font-weight: bold;
+    font-size: 15px;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background 0.2s ease;
+    width: 100%;
+}
+
+.submit-btn:hover {
+    background-color: #ff8c00;
+}
+
+
+
+

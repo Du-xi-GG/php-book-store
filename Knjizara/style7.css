@@ -1,0 +1,107 @@
+/* Reset osnovnog ponašanja */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    background-color: #333;
+    font-family: Arial, sans-serif;
+    color: #fff;
+}
+
+/* HEADER */
+header {
+    width: 100%;
+    background-color: #111;
+    color: white;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 30px;
+    font-size: 18px;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.3);
+}
+
+main {
+    padding: 20px;
+}
+
+.nav-left {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    font-weight: bold;
+    font-size: 20px;
+}
+
+.nav-left i {
+    font-size: 22px;
+}
+
+.nav-right a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    margin-left: 20px;
+    transition: color 0.2s;
+}
+
+.nav-right a:hover {
+    color: #e94560;
+}
+
+
+/* KORPA TABELA */
+.cart-header, .cart-row {
+    display: grid;
+    grid-template-columns: 1.5fr 1fr 1fr 1fr auto;
+    text-align: center;
+    align-items: center;
+    background-color: #292929;
+    padding: 5px 15px;
+    margin: 5px 30px 5px 30px;
+    border-radius: 4px;
+}
+
+.cart-header {
+    background-color: #3a3a3a;
+    font-weight: bold;
+}
+
+.cart-row > div, .cart-header > div {
+    padding: 12px;
+    text-align: center;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-right: 1px solid #444;
+}
+
+
+.cart-row form {
+    display: contents;
+}
+
+
+.btn-delete {
+    background-color: #e94560;
+    color: #fff;
+    padding: 6px 12px;
+    border-radius: 5px;
+    text-decoration: none;
+    display: inline-block;
+    transition: background-color 0.2s;
+}
+
+.btn-delete:hover {
+    background-color: #ff4f6a;
+}
+
+.ukupno {
+    margin: 30px 30px 0 30px;
+    font-size: 1.3em;
+    text-align: right;
+}
+
